@@ -8,6 +8,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: untuk-kamu-sayang-build
     steps:
       - uses: actions/checkout@v4
 
@@ -17,7 +20,7 @@ jobs:
           node-version: 20
 
       - name: Install dependencies
-        run: npm ci
+        run: npm install
 
       - name: Sync Capacitor Android
         run: npx cap sync android
@@ -29,12 +32,11 @@ jobs:
           java-version: 17
 
       - name: Build Debug APK
-        working-directory: android
+        working-directory: untuk-kamu-sayang-build/android
         run: chmod +x gradlew && ./gradlew assembleDebug
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: untuk-kamu-sayang-debug-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
-          
+          path: untuk-kamu-sayang-build/android/app/build/outputs/apk/debug/app-debug.apk
