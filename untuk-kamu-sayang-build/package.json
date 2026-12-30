@@ -1,0 +1,16 @@
+{
+  "name": "untuk-kamu-sayang-build",
+  "version": "1.0.0",
+  "description": "Aplikasi web interaktif romantis **100% offline** (tanpa library luar, tanpa MP3 eksternal, suara piano & efek sintetis langsung dari Web Audio API browser).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/core": "^9.2.1"
+  }
+}

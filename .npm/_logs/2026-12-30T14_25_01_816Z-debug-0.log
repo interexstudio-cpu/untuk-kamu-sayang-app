@@ -1,0 +1,20 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@12.2.3
+2 info using node@v24.24.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/untuk-kamu-sayang-build/.npmrc
+5 silly config load:file:/data/data/com.termux/files/home/.npmrc
+6 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+7 verbose title npm exec cap add android
+8 verbose argv "exec" "--" "cap" "add" "android"
+9 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-12-30T14_25_01_816Z-
+10 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-12-30T14_25_01_816Z-debug-0.log
+11 silly logfile done cleaning log files
+12 notice run untuk-kamu-sayang-build@1.0.0 npx
+13 notice run 'cap' add android
+14 verbose cwd /data/data/com.termux/files/home/untuk-kamu-sayang-build
+15 verbose os Linux 5.15.206-android13-8-00056-g3f87b8704e9e-ab15683575
+16 verbose node v24.24.0
+17 verbose npm  v12.2.3
+18 verbose exit 0
+19 info ok
