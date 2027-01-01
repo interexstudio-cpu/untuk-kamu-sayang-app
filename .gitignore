@@ -1,0 +1,11 @@
+.npm/
+.local/
+tmp/
+backup_plafonova/
+tarisa2027-work/
+aripwall-build/
+aripwall-kalkulator-dinding/
+ubinova-studio/
+aripwall-release.jks
+update_aripceiling_v5.sh
+*.bak_*
